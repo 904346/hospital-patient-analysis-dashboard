@@ -1,0 +1,21 @@
+Patient_ID,Name,Gender,Age,Disease,Days_Admitted,Bill_Amount
+1001,Arun,Male,25,Fever,3,5000
+1002,Mary,Female,32,Diabetes,5,12000
+1003,Rahul,Male,45,Heart Disease,8,35000
+1004,Grace,Female,28,Fever,2,4000
+1005,Ahmed,Male,50,Diabetes,6,15000
+1006,Sara,Female,36,Asthma,4,9000
+1007,Joseph,Male,60,Heart Disease,10,45000
+1008,Fatima,Female,30,Asthma,3,7000
+1009,David,Male,40,Fever,2,3500
+1010,Aisha,Female,55,Diabetes,7,18000
+1011,John,Male,48,Heart Disease,9,40000
+1012,Rebecca,Female,35,Asthma,5,11000
+1013,Priya,Female,29,Fever,3,5500
+1014,Ananya,Female,42,Diabetes,6,16000
+1015,Kavin,Male,38,Asthma,4,9500
+1016,Ravi,Male,52,Heart Disease,8,38000
+1017,Kavya,Female,31,Fever,2,4500
+1018,Elizabeth,Female,46,Diabetes,7,19000
+1019,Sanjay,Male,44,Asthma,5,12000
+1020,Imran,Male,57,Heart Disease,9,42000
